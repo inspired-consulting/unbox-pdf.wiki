@@ -19,6 +19,10 @@
 - [Headers, footers, and page numbers](Headers-footers-and-page-numbers)
 - [Styling and custom drawing](Styling-and-custom-drawing)
 
+**Design**
+
+- [Designing reports for Unbox](Designing-reports-for-Unbox)
+
 **Project**
 
 - [Source and samples](https://github.com/inspired-consulting/unbox-pdf)

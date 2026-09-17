@@ -37,6 +37,7 @@ scope.
 | [Tables](Tables) | Define columns, style cells and dividers, and repeat table headers. |
 | [Headers, footers, and page numbers](Headers-footers-and-page-numbers) | Add repeated page content and “Page x of y.” |
 | [Styling and custom drawing](Styling-and-custom-drawing) | Add backgrounds, rounded borders, and simple drawn graphics. |
+| [Designing reports for Unbox](Designing-reports-for-Unbox) | For designers: what is cheap, what is expensive, and what a handover should specify. |
 
 ## A few expectations
 
